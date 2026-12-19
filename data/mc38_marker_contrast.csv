@@ -1,0 +1,12 @@
+dataset,context,n,mean_log2_vim_over_epi,min,max
+GSE165889,in vivo subcutaneous MC38 tumors (host stroma present),3,-0.96,-1.32,-0.7
+GSE203597,in vivo subcutaneous MC38 tumors in WT B6 hosts (host stroma present),4,1.0,0.28,2.15
+Zhong2020_cells,in vitro cultured MC38 cells (pure tumor cells),3,10.91,10.89,10.92
+Zhong2020_tumors,in vivo subcutaneous MC38 tumors (host stroma present),2,10.55,10.54,10.56
+GSE195710,in vitro cultured MC38 cells,3,9.74,9.71,9.76
+GSE297011,in vitro cultured MC38 cells,3,9.14,9.04,9.27
+GSE297452,in vitro cultured MC38 cells,3,7.45,7.35,7.64
+GSE328719,in vitro cultured MC38 cells (INFERRED from cell-line design),4,8.7,8.63,8.78
+GSE324386,in vitro cultured MC38 cells,18,11.92,11.26,12.39
+GSE276964,in vitro cultured MC38 cells,3,16.21,16.19,16.23
+GSE244139,in vitro cultured MC38 cells (INFERRED from electroporation design),2,11.15,10.9,11.41

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this audit, please cite it as below."
+title: "MC38 Literature, Cell-Bank and Marker-Expression Audit for Claude Conjectures #290"
+type: dataset
+authors:
+  - family-names: "Privette"
+    given-names: "Scott"
+    affiliation: "Sir Xcott Enterprises LLC"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/sirxcott/mc38-conjecture-290-audit"
+url: "https://github.com/sirxcott/mc38-conjecture-290-audit"
+abstract: "Public-data-only literature, cell-bank and GEO/PMC marker-expression audit of MC38 cell-of-origin and stock-heterogeneity questions raised by Claude Conjectures #290. Multiple unrelated tumours under the MC38 label: strengthened. Sarcoma origin for Groups A-C: unresolved. Fourth tumour as original Colon 38: plausible lead with thin evidence."
+keywords:
+  - MC38
+  - Colon 38
+  - cell of origin
+  - cell line authentication
+  - tumour heterogeneity
+  - sarcoma
+  - colorectal cancer
+  - gene expression
+  - GEO
+  - open science
+references:
+  - type: generic
+    title: "Claude Conjectures #290"
+    url: "https://conjectures.claude.com/genome-gazing/290"
